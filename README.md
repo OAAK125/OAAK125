@@ -17,7 +17,9 @@
 ---
 
 ### 👤 About Me
-Product Manager holding BSc in Computer Science, with a strong foundation in front-end web development  and UI/UX design. Proven track record of accelerating product velocity, reducing engineering rework by 25%, and leading agile cross-functional teams. Adept at managing the end-to-end product lifecycle from user research to technical launch.
+I bridge the gap between business goals, design, and technical execution. Holding a BSc in Computer Science, my unique edge as a Product Manager lies in my ability to speak the language of developers, designers, and business stakeholders fluently.
+
+I've redesigned a broken sign-up flow to hit 100% task completion in usability testing, cut engineering rework by 25% through tighter design-engineering handoffs, and shipped a subscription cost optimizer from problem definition to launch, with 60% of its recommendations accepted by early testers. I also built a full-stack certification platform in Next.js and Supabase, so I understand what it takes to turn a design into a working product.
 
 - 🔭 I’m currently working on **[Subscription Cost Optimizer]**
   
@@ -31,10 +33,10 @@ Product Manager holding BSc in Computer Science, with a strong foundation in fro
   </tr>
   <tr>
     <td align="center">
-       Product Strategy, User Research & Discovery, Market & Competitive Analysis, Product Analytics, Feature Prioritization, Agile/Scrum Roadmapping, Lifecycle Management.
+       Product Strategy, User Research & Discovery, Market & Competitive Analysis, Feature Prioritization, Agile/Scrum Roadmapping, Lifecycle Management, Product Analytics, Data-Driven Decision Making.
     </td>
     <td align="center">
-      HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, Next.js, React, Supabase, Vercel, PostgreSQL, REST  APIs, Git/GitHub, System Architecture, Technical Writing.
+      HTML5, CSS3, JavaScript (ES6+), Tailwind CSS, Next.js, React, TypeScript, Supabase, Vercel, PostgreSQL, REST  APIs, Git/GitHub, System Architecture, Technical Writing, AI-Assisted Workflows (Claude, ChatGPT, Replit, Builder.io)
     </td>
   </tr>
 </table>
