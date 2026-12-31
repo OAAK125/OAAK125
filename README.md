@@ -1,4 +1,6 @@
-<img src="banner.svg" width="100%" alt="Obaapa Ama, Product Manager">
+<img src="banner.svg" width="100%" alt="Obaapa Ama, Product Manager. Background in UI/UX Design and Frontend Development">
+
+**Product Manager | Background in UI/UX Design & Frontend Development**
 
 I speak the language of developers, designers and business stakeholders. I shipped a subscription cost optimizer from problem definition to launch, and built a certification platform in Next.js and Supabase.
 
