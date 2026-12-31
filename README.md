@@ -1,17 +1,31 @@
-<img src="banner.svg" width="100%" alt="Obaapa Ama, Product Manager. Background in UI/UX Design and Frontend Development">
+<img src="hero.svg" width="100%" alt="Obaapa Ama. Product Manager, background in UI/UX Design and Frontend Development">
 
-**Product Manager | Background in UI/UX Design & Frontend Development**
-
-I speak the language of developers, designers and business stakeholders. I shipped a subscription cost optimizer from problem definition to launch, and built a certification platform in Next.js and Supabase.
+I speak the language of developers, designers and business stakeholders.
 
 🌐 [Portfolio](https://oaak.framer.website/) · 💼 [LinkedIn](https://linkedin.com/in/oaampaben)
 
-## Projects
+## Selected work
 
-<a href="https://github.com/OAAK125/SubSave_Subscription_Optimizer"><img src="subsave.svg" width="100%" alt="SubSave: Subscription Optimizer"></a>
+<a href="https://github.com/OAAK125/SubSave_Subscription_Optimizer"><img src="subsave.svg" width="100%" alt="SubSave: subscription cost optimizer"></a>
 
-**SubSave** · [Live demo](https://sub-save-subscription-optimizer-sub.vercel.app/) · [Case study](https://oaak.framer.website/projects/subsave-subscription-cost-optimizer) · [Code](https://github.com/OAAK125/SubSave_Subscription_Optimizer)
+[**Live demo**](https://sub-save-subscription-optimizer-sub.vercel.app/) · [Case study](https://oaak.framer.website/projects/subsave-subscription-cost-optimizer) · [Code](https://github.com/OAAK125/SubSave_Subscription_Optimizer)
 
-<a href="https://github.com/OAAK125/Final_Year_Project"><img src="certprep.svg" width="100%" alt="IT Certification Prep Platform"></a>
+<details>
+<summary><b>Peek inside SubSave</b></summary>
 
-**Final Year Project** (team project) · [Landing page](https://final-year-project-olive-omega.vercel.app/) · [Code](https://github.com/OAAK125/Final_Year_Project)
+- **Problem:** subscription trackers help people cancel, but overlook cheaper ways to keep what they love.
+- **My role:** product manager and designer.
+- **Result:** 60% of recommendations accepted by early testers.
+</details>
+
+<a href="https://github.com/OAAK125/Final_Year_Project"><img src="certprep.svg" width="100%" alt="IT certification preparation platform"></a>
+
+[**Landing page**](https://final-year-project-olive-omega.vercel.app/) · [Code](https://github.com/OAAK125/Final_Year_Project)
+
+<details>
+<summary><b>Peek inside Cert Prep</b></summary>
+
+- **What it does:** practice tests, progress analytics and a community question bank.
+- **Built with:** Next.js, Supabase, Tailwind CSS and Paystack.
+- **Team:** a final year project built with a teammate.
+</details>
